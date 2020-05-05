@@ -10,7 +10,7 @@ Welcome to the `func-switch` wiki!
   - [Conditions](#conditions)
     - [Value conditions](#value-conditions)
     - [Array conditions](#array-conditions)
-    - [Evaluation functions](#evaluation functions)
+    - [Evaluation functions](#evaluation-functions)
   - [Fallthrough](#fallthrough)
 
 ## Concepts
