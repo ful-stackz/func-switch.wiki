@@ -79,7 +79,7 @@ $switch(status)
 
 ### Conditions
 
-> `.when(condition: T | T[] | (value: T) => boolean, callback: (value: T) => void): Switch<T>
+> `.when(condition: T | T[] | (value: T) => boolean, callback: (value: T) => void): Switch<T>`
 
 In `func-switch` conditions are chained to the main switch tree with the help of the `.when()` function. The original value can be matched against different types of conditions - value, array of values or an evaluating function.
 
